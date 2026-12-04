@@ -1,10 +1,10 @@
 {
  "user": "juanarenduelesb-byte",
- "updated": "2026-12-03",
- "total": 44,
- "active_days": 19,
- "current_streak": 15,
- "longest_streak": 15,
+ "updated": "2026-12-04",
+ "total": 49,
+ "active_days": 20,
+ "current_streak": 16,
+ "longest_streak": 16,
  "best_day": {
   "date": "2026-11-29",
   "count": 21,
@@ -24,13 +24,13 @@
   "2026-09": 0,
   "2026-10": 0,
   "2026-11": 41,
-  "2026-12": 2
+  "2026-12": 7
  },
  "weekday": [
   4,
   4,
   8,
-  2,
+  7,
   2,
   2,
   22
@@ -1878,6 +1878,11 @@
   },
   {
    "date": "2026-12-03",
+   "count": 5,
+   "level": 4
+  },
+  {
+   "date": "2026-12-04",
    "count": 0,
    "level": 0
   }
